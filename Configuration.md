@@ -23,7 +23,7 @@ For a complete list of all available settings, please see the [`config.php`](src
 
 ## CSS Settings
 
-Every element used in the lightbox markup can have its CSS classes changed. For every element, there is a single core CSS class and an additional list of CSS classes. Lists of classes are useful for applying atomic classes with utilities and frameworks such as Unocss or Tailwind.
+Every element used in the lightbox markup can have its CSS classes renamed and changed. For every element in the generated markup, there is a single core CSS class, plus an additional list of CSS classes that can be provided. Lists of classes are useful for applying atomic classes with utilities and frameworks such as Unocss or Tailwind.
 
 ### Disabling decorative styles
 
