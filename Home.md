@@ -34,4 +34,4 @@ To get started quickly, create an `AssetQuery` and provide it to the gallery met
 {{ craft.lightbox.render() }}
 ```
 
-See the [Templating](https://github.com/dodecastudio/craft-lightbox/wiki/Templating) page for details.
+See the [Templating page](https://github.com/dodecastudio/craft-lightbox/wiki/Templating) for more examples and the [Configuration page](https://github.com/dodecastudio/craft-lightbox/wiki/Configuration) a full guide to available settings.
