@@ -23,7 +23,7 @@ Install the plugin as follows:
 
 ## Getting started
 
-To get started quickly, create an `AssetQuery` and provide it to the gallery method. Then include lightbox's render` method:
+To get started, create an `AssetQuery` and give it to lightbox's `gallery` method. Then include lightbox's `render` method:
 
 ```twig
 {# Embed a gallery of images that will all launch the Lightbox #}
