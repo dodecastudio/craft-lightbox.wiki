@@ -17,29 +17,6 @@ To do this, you will need an `Asset` resource and the plugin's `linkAttrs` metho
 {% set myAsset = craft.assets().one() %}
 <a {{ craft.lightbox.linkAttrs(myAsset) }}>Launch {{myAsset.filename}} in Lightbox</a>
 ```
-
-## Customising lightbox markup
-
-### Lightbox controls
-
-There are three `button` elements that are used to control the lightbox: Close, Previous and Next. You can change the HTML contents of each `button` by passing in a custom one to the main `render` method. You can pass both  
-				
-```twig	
-{# If you don't wish to change any control, pass a null value #}
-{% set closeButton = null %}
-					
-{% set previousButton %}
-   <strong>Previous</strong>
-{% endset %}
-					
-{% set nextButton %}
-   <strong>Next</strong>
-{% endset %}
-			
-{# Embed the Lightbox on the page #}
-{{ craft.lightbox.lightbox(closeButton, previousButton, nextButton) }}
-```
-
 ## Embedding a gallery
 
 The plugin can easily generate markup for an image gallery. This is essentially a group of images that all launch the lightbox when clicked. To create a gallery, simply pass an `AssetQuery` to the gallery method:
@@ -70,6 +47,30 @@ To keep multiple images on the same in separate galleries, simply assign them di
 {% set myAssetQuery = craft.assets().limit(20) %}
 {{ craft.lightbox.gallery(myAssetQuery, "Gallery two") }}
 ```
+
+
+## Advanced usage
+
+### Customising the lightbox controls
+
+There are three `button` elements that are used to control the lightbox: Close, Previous and Next. You can change the HTML contents of each `button` by passing in a custom one to the main `render` method. You can pass both  
+				
+```twig	
+{# If you don't wish to change any control, pass a null value #}
+{% set closeButton = null %}
+					
+{% set previousButton %}
+   <strong>Previous</strong>
+{% endset %}
+					
+{% set nextButton %}
+   <strong>Next</strong>
+{% endset %}
+			
+{# Embed the Lightbox on the page #}
+{{ craft.lightbox.lightbox(closeButton, previousButton, nextButton) }}
+```
+
 
 ### Creating your own gallery
 
