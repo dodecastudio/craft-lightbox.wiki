@@ -17,4 +17,4 @@ Install the plugin as follows:
 
        composer require dodecastudio/craft-lightbox
 
-3. In the Control Panel, go to Settings → Plugins and click the “Install” button for Lightbox.
+3. In the Control Panel, go to **Settings** → **Plugins** and click the **Install** button for Craft Lightbox.
