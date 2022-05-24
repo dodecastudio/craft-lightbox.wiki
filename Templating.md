@@ -37,13 +37,13 @@ The gallery title will be read out by assistive technologies.
 
 ### Embedding multiple galleries
 
-To keep multiple images on the same in separate galleries, simply assign them different gallery names:
+To keep multiple images on the same page in separate galleries, simply assign them different gallery names:
 
 ```twig
-{# Launch a single image in a gallery #}
+{# Launch a single image in the first gallery #}
 {% set myAsset = craft.assets().one() %}
 <a {{ craft.lightbox.linkAttrs(myAsset, "Gallery one") }}>Launch {{myAsset.filename}} in Lightbox</a>
-{# Embed a gallery that launches in a seperate Lightbox  #}
+{# Embed a second gallery that launches in a separate Lightbox  #}
 {% set myAssetQuery = craft.assets().limit(20) %}
 {{ craft.lightbox.gallery(myAssetQuery, "Gallery two") }}
 ```
