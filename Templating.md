@@ -4,7 +4,7 @@ Lightbox must be embedded in to your page templates, on every page you intend to
 
 ```twig
 {# Embed the Lightbox on the page #}
-{{ craft.lightbox.lightbox() }}
+{{ craft.lightbox.render() }}
 ```
 
 ## Launching the lightbox
@@ -59,4 +59,26 @@ To fully customise the markup of a gallery, it is straightforward enough to gene
 {% for myAsset in myAssetQuery %}
    <button {{ craft.lightbox.linkAttrs(myAsset, "Craft Assets Gallery") }}><img src="{{myAsset.url}}" alt="{{myAsset.alt}}"/></button>
 {% endfor %}
+```
+
+## Customising lightbox markup
+
+### Lightbox controls
+
+There are three `button` elements that are used to control the lightbox: Close, Previous and Next. You can change the HTML contents of each `button` by passing in a custom one to the main `render` method. You can pass both  
+				
+```twig	
+{# If you don't wish to change any control, pass a null value #}
+{% set closeButton = null %}
+					
+{% set previousButton %}
+   <strong>Previous</strong>
+{% endset %}
+					
+{% set nextButton %}
+   <strong>Next</strong>
+{% endset %}
+			
+{# Embed the Lightbox on the page #}
+{{ craft.lightbox.lightbox(closeButton, previousButton, nextButton) }}
 ```
