@@ -47,6 +47,8 @@ return [
 ];
 ```
 
+**Warning**: Unsurprisingly, this will prevent the lightbox from functioning in the expected way.
+
 
 ### Customising CSS classnames
 
