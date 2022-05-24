@@ -21,7 +21,7 @@ For a complete list of all available settings, please see the [`config.php`](src
 | `transformSizeXl`         | `int`    | 2400                | The maximum width or height for the extra large image transform, applied to an image in the Lightbox.                                                                                                                                                                                                                           |
 | `useAverageColorThemeing` | `bool`   | `true`              | If [Craft Blurhash](https://plugins.craftcms.com/blur-hash?cmsConstraint=%5E4.0) is installed, enabling this will use an image's [average color](https://github.com/dodecastudio/craft-blurhash/tree/craft-v4#returning-average-color-for-an-image) as the background-color of the Lightbox when that image is being displayed. |
 
-### CSS Settings
+## CSS Settings
 
 Every element used in the lightbox markup can have its CSS classes changed. For every element, there is a single core CSS class and an additional list of CSS classes. Lists of classes are useful for applying atomic classes with utilities and frameworks such as Unocss or Tailwind.
 
