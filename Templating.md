@@ -1,1 +1,62 @@
-TBD
+## Adding the lightbox your templates
+
+Lightbox must be embedded in to your page templates, on every page you intend to use it, like so:
+
+```twig
+{# Embed the Lightbox on the page #}
+{{ craft.lightbox.lightbox() }}
+```
+
+## Launching the lightbox
+
+With the lightbox embedded in your page, a trigger is needed to launch the lightbox. 
+To do this, you will need an `Asset` resource and the plugin's `linkAttrs` method to generate a link e.g:
+
+```twig
+{# Display a link that launches the Lightbox #}
+{% set myAsset = craft.assets().one() %}
+<a {{ craft.lightbox.linkAttrs(myAsset) }}>Launch {{myAsset.filename}} in Lightbox</a>
+```
+
+## Embedding a gallery
+
+The plugin can easily generate markup for an image gallery. This is essentially a group of images that all launch the lightbox when clicked. To create a gallery, simply pass an `AssetQuery` to the gallery method:
+
+```twig
+{# Embed a gallery of images that will all launch the Lightbox #}
+{% set myAssetQuery = craft.assets().limit(20) %}
+{{ craft.lightbox.gallery(myAssetQuery) }}
+```
+
+To improve accessibility, give the gallery a title like so:
+
+```twig
+{{ craft.lightbox.gallery(myAssetQuery, "Craft Assets Gallery") }}`
+```
+
+The gallery title will be read out by assistive technologies.
+
+### Embedding multiple galleries
+
+To keep multiple images on the same in separate galleries, simply assign them different gallery names:
+
+```twig
+{# Launch a single image in a gallery #}
+{% set myAsset = craft.assets().one() %}
+<a {{ craft.lightbox.linkAttrs(myAsset, "Gallery one") }}>Launch {{myAsset.filename}} in Lightbox</a>
+{# Embed a gallery that launches in a seperate Lightbox  #}
+{% set myAssetQuery = craft.assets().limit(20) %}
+{{ craft.lightbox.gallery(myAssetQuery, "Gallery two") }}
+```
+
+### Creating your own gallery
+
+To fully customise the markup of a gallery, it is straightforward enough to generate your own markup in the way that you'd expect.
+
+```twig
+{# Embed a gallery of images #}
+{% set myAssetQuery = craft.assets().limit(20) %}
+{% for myAsset in myAssetQuery %}
+   <button {{ craft.lightbox.linkAttrs(myAsset, "Craft Assets Gallery") }}><img src="{{myAsset.url}}" alt="{{myAsset.alt}}"/></button>
+{% endfor %}
+```
