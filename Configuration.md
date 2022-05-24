@@ -25,6 +25,31 @@ For a complete list of all available settings, please see the [`config.php`](src
 
 Every element used in the lightbox markup can have its CSS classes changed. For every element, there is a single core CSS class and an additional list of CSS classes. Lists of classes are useful for applying atomic classes with utilities and frameworks such as Unocss or Tailwind.
 
+### Disabling decorative styles
+
+The Lightbox comes with pre-existing styles which can be easily disabled in the config like so:
+
+```php
+return [
+  'includeDecorativeCss' => false,
+];
+```
+
+You can then create your own classes to style the Lightbox however you wish.
+
+### Disabling essential styles
+
+The essential styles are recommended as they provide the bare minimum for the Lightbox to function. However, if you want to start completely from scratch, you can disable them easily enough:
+
+```php
+return [
+  'includeEssentialCss' => false,
+];
+```
+
+
+### Customising CSS classnames
+
 | Setting                   | Type     | Default             | Description                                                                                                                                                                                                                                                                                                                     |
 | ------------------------- | -------- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `cssClassLightboxModal` | `string` | `clb-modal` | CSS class for the lightbox modal itself. |
