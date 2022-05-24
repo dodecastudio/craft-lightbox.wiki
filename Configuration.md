@@ -1,4 +1,8 @@
-Most aspects of the lightbox can be configured through the plugin's [`config.php`](src/config.php) or through [templating](https://github.com/dodecastudio/craft-lightbox/wiki/Templating).
+Most aspects of the lightbox can be configured through the plugin's [`config.php`](src/config.php) settings, or through [templating customisation](https://github.com/dodecastudio/craft-lightbox/wiki/Templating).
+
+For a complete list of all available settings, please see the [`config.php`](src/config.php) example.
+
+## Core settings
 
 
 | Setting                   | Type     | Default             | Description                                                                                                                                                                                                                                                                                                                     |
@@ -17,4 +21,46 @@ Most aspects of the lightbox can be configured through the plugin's [`config.php
 | `transformSizeXl`         | `int`    | 2400                | The maximum width or height for the extra large image transform, applied to an image in the Lightbox.                                                                                                                                                                                                                           |
 | `useAverageColorThemeing` | `bool`   | `true`              | If [Craft Blurhash](https://plugins.craftcms.com/blur-hash?cmsConstraint=%5E4.0) is installed, enabling this will use an image's [average color](https://github.com/dodecastudio/craft-blurhash/tree/craft-v4#returning-average-color-for-an-image) as the background-color of the Lightbox when that image is being displayed. |
 
-For a complete list of all available settings, please see the [`config.php`](src/config.php) example.
+### CSS Settings
+
+Every element used in the lightbox markup can have its CSS classes changed. For every element, there is a single core CSS class and an additional list of CSS classes. Lists of classes are useful for applying atomic classes with utilities and frameworks such as Unocss or Tailwind.
+
+| Setting                   | Type     | Default             | Description                                                                                                                                                                                                                                                                                                                     |
+| ------------------------- | -------- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `cssClassLightboxModal` | `string` | `clb-modal` | CSS class for the lightbox modal itself. |
+| `cssClassesLightboxModal` | `string` | | List of CSS class for the lightbox modal itself. |
+| `cssClassLightboxContainer` | `string` | `clb-container` | CSS class for the lightbox modal's first child, the container. |
+| `cssClassesLightboxContainer` | `string` | | List of CSS classes for the lightbox modal's first child, the container. |
+| `cssClassLightboxControlClose` | `string` | `clb-control-close` | CSS class for the close control within the lightbox. |
+| `cssClassesLightboxControlClose` | `string` | | List of CSS classes for the close control within the lightbox. |
+| `cssClassLightboxControlCloseSvg` | `string` | `clb-control-close-svg` | CSS class for the SVG icon in the close control within the lightbox. |
+| `cssClassesLightboxControlCloseSvg` | `string` | | List of CSS classes for the SVG icon in the close control within the lightbox. |
+| `cssClassLightboxControlPrevious` | `string` | `clb-control-previous` | CSS class for the "previous image" control within the lightbox. |
+| `cssClassesLightboxControlPrevious` | `string` | | List of CSS classes for the "previous image" control within the lightbox. |
+| `cssClassLightboxControlPreviousSvg` | `string` | `clb-control-previous-svg` | CSS class for the SVG icon in the "previous image" control within the lightbox. |
+| `cssClassesLightboxControlPreviousSvg` | `string` | | List of CSS classes for the SVG icon in the "previous image" control within the lightbox. |
+| `cssClassLightboxControlNext` | `string` | `clb-control-next` | CSS class for the "next image" control within the lightbox. |
+| `cssClassesLightboxControlNext` | `string` | | List of CSS classes for the "next image" control within the lightbox. |
+| `cssClassLightboxControlNextSvg` | `string` | `clb-control-next-svg` | CSS class for the SVG icon in the "next image" control within the lightbox. |
+| `cssClassesLightboxControlNextSvg` | `string` | | List of CSS classes for the SVG icon in the "next image" control within the lightbox. |
+| `cssClassLightboxContent` | `string` | `clb-content` | CSS class for the content wrapper, which contains the frame and info elements. |
+| `cssClassesLightboxContent` | `string` | | List of CSS classes for the content wrapper, which contains the frame and info elements. |
+| `cssClassLightboxFrame` | `string` | `clb-frame` | CSS class for the frame, which contains the image. |
+| `cssClassesLightboxFrame` | `string` | | List of CSS classes for the frame, which contains the image. |
+| `cssClassLightboxPicture` | `string` | `clb-picture` | CSS class for the img tag for the picture element for the lightbox image being displayed. |
+| `cssClassesLightboxPicture` | `string` | | List of CSS classes for the img tag for the picture element for the lightbox image being displayed.  |
+| `cssClassLightboxImage` | `string` | `clb-image` | CSS class for the img tag for the lightbox image being displayed. |
+| `cssClassesLightboxImage` | `string` | | List of CSS classes for the img tag for the lightbox image being displayed. |
+| `cssClassLightboxImageLoading` | `string` | `clb-image--loading` | List of CSS Classes applied to the lightbox image whilst it is loading |
+| `cssClassLightboxInfoTotal` | `string` | `clb-total` | CSS class for the image counter, which displays the current image number and the total number of images in the lightbox. |
+| `cssClassesLightboxInfoTotal` | `string` | | List of CSS classes for the image counter in the lightbox. |
+| `cssClassLightboxInfoCaption` | `string` | `clb-caption` | CSS class for the image caption. |
+| `cssClassesLightboxInfoCaption` | `string` | | List of CSS classes for the image caption.  |
+| `cssClassGallery` | `string` | `clb-gallery` | CSS class for the gallery container. |
+| `cssClassesGallery` | `string` | | List of CSS classes for the gallery container. |
+| `cssClassGalleryLink` | `string` | `clb-gallery-link` | CSS class for the links that wrap gallery images. |
+| `cssClassesGalleryLink` | `string` | | List of CSS classes for the links that wrap gallery images.  |
+| `cssClassGalleryImage` | `string` | `clb-gallery-image` | CSS class for the images in a gallery. |
+| `cssClassesGalleryImage` | `string` | | List of CSS classes for the images in a gallery. |
+| `cssClassScreenReaderOnly` | `string` | `clb-sr-only` | CSS class for the images in a gallery. |
+| `cssClassesScreenReaderOnly` | `string` | | List of CSS classes for the images in a gallery. |
