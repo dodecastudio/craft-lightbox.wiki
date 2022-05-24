@@ -20,3 +20,18 @@ Install the plugin as follows:
        composer require dodecastudio/craft-lightbox
 
 3. In the Control Panel, go to **Settings** → **Plugins** and click the **Install** button for Craft Lightbox.
+
+## Getting started
+
+To get started quickly, create an `AssetQuery` and provide it to the gallery method. Then include lightbox's render` method:
+
+```twig
+{# Embed a gallery of images that will all launch the Lightbox #}
+{% set myAssetQuery = craft.assets().limit(20) %}
+{{ craft.lightbox.gallery(myAssetQuery) }}
+
+{# Embed the Lightbox on the page #}
+{{ craft.lightbox.render() }}
+```
+
+See the [Templating](https://github.com/dodecastudio/craft-lightbox/wiki/Templating) page for details.
