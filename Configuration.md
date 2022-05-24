@@ -1,1 +1,1 @@
-TBD
+Most aspects of the lightbox can be configured through the plugins.
