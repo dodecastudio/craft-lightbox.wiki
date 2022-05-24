@@ -53,7 +53,7 @@ To keep multiple images on the same page in separate galleries, simply assign th
 
 ### Customising the lightbox controls
 
-There are three `button` elements that are used to control the lightbox: Close, Previous and Next. You can change the HTML contents of each `button` by passing in a custom one to the main `render` method. You can pass both  
+There are three `button` elements that are used to control the lightbox: Close, Previous and Next. You can change the HTML contents of each `button` element by passing in your own markup to the main `render` method.
 				
 ```twig	
 {# If you don't wish to change any control, pass a null value #}
