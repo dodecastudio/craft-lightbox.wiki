@@ -2,7 +2,7 @@
 
 **`craft.lightbox.render(closeButton, previousButton, nextButton)`**
 
-Renders the markup for lightbox. See [Adding the lightbox to your templates](https://github.com/dodecastudio/craft-lightbox/wiki/Templating#adding-the-lightbox-your-templates).
+Renders the markup for lightbox. See [Adding the lightbox to your templates](Templating#adding-the-lightbox-your-templates).
 
 **`craft.lightbox.gallery(assetsQuery, galleryTitle)`**
 
