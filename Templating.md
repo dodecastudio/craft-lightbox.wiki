@@ -16,6 +16,13 @@ Returns an array of attributes required for generating a link to launch the ligh
  
 Returns an array of attributes required for generating a gallery of images. See [Creating your own gallery](https://github.com/dodecastudio/craft-lightbox/wiki/Templating#creating-your-own-gallery).
 
+**`craft.lightbox.getSettingValue(settingName)`**
+ 
+Returns the loading setting value for a given setting.
+
+**`craft.lightbox.getSettings()`**
+ 
+A shortcut for returning a copy of the loaded plugin config object. See [Creating your own gallery](https://github.com/dodecastudio/craft-lightbox/wiki/Templating#creating-your-own-gallery).
 
 
 
@@ -106,3 +113,8 @@ To fully customise the markup of a gallery, it is straightforward enough to gene
    <button {{ craft.lightbox.linkAttrs(myAsset, "Craft Assets Gallery") }}><img src="{{myAsset.url}}" alt="{{myAsset.alt}}"/></button>
 {% endfor %}
 ```
+
+
+### Accessing settings from templates
+
+TBD
