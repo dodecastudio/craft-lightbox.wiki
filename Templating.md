@@ -1,18 +1,18 @@
 ## Available variables
 
-#### `craft.lightbox.render(closeButton, previousButton, nextButton)`
+**`craft.lightbox.render(closeButton, previousButton, nextButton)`**
 
 Renders the markup for lightbox. See [Adding the lightbox to your templates](https://github.com/dodecastudio/craft-lightbox/wiki/Templating#adding-the-lightbox-your-templates).
 
-#### `craft.lightbox.gallery(assetsQuery, galleryTitle)`
+**`craft.lightbox.gallery(assetsQuery, galleryTitle)`**
 
 Renders a gallery of images that launch the lightbox. See [Embedding a gallery](https://github.com/dodecastudio/craft-lightbox/wiki/Templating#embedding-a-gallery).
 
-#### `craft.lightbox.linkAttrs(asset, galleryTitle)`
+**`craft.lightbox.linkAttrs(asset, galleryTitle)`**
  
 Returns an array of attributes required for generating a link to launch the lightbox. See [Launching the lightbox](https://github.com/dodecastudio/craft-lightbox/wiki/Templating#launching-the-lightbox).
 
-`craft.lightbox.galleryAttrs(asset, galleryTitle)`
+**`craft.lightbox.galleryAttrs(asset, galleryTitle)`**
  
 Returns an array of attributes required for generating a gallery of images. See [Creating your own gallery](https://github.com/dodecastudio/craft-lightbox/wiki/Templating#creating-your-own-gallery).
 
