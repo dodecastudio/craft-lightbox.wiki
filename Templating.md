@@ -2,28 +2,27 @@
 
 **`craft.lightbox.render(closeButton, previousButton, nextButton)`**
 
-Renders the markup for lightbox. See [Adding the lightbox to your templates](Templating#adding-the-lightbox-your-templates).
+Renders the markup for lightbox. See [Adding the lightbox to your templates](#adding-the-lightbox-your-templates).
 
 **`craft.lightbox.gallery(assetsQuery, galleryTitle)`**
 
-Renders a gallery of images that launch the lightbox. See [Embedding a gallery](https://github.com/dodecastudio/craft-lightbox/wiki/Templating#embedding-a-gallery).
+Renders a gallery of images that launch the lightbox. See [Embedding a gallery](#embedding-a-gallery).
 
 **`craft.lightbox.linkAttrs(asset, galleryTitle)`**
  
-Returns an array of attributes required for generating a link to launch the lightbox. See [Launching the lightbox](https://github.com/dodecastudio/craft-lightbox/wiki/Templating#launching-the-lightbox).
+Returns an array of attributes required for generating a link to launch the lightbox. See [Launching the lightbox](#launching-the-lightbox).
 
 **`craft.lightbox.galleryAttrs(asset, galleryTitle)`**
  
-Returns an array of attributes required for generating a gallery of images. See [Creating your own gallery](https://github.com/dodecastudio/craft-lightbox/wiki/Templating#creating-your-own-gallery).
+Returns an array of attributes required for generating a gallery of images. See [Creating your own gallery](#creating-your-own-gallery).
 
 **`craft.lightbox.getSettingValue(settingName)`**
  
-Returns the loading setting value for a given setting.
+Returns the loading setting value for a given setting. See [Accessing settings from templates](#accessing-settings-from-templates).
 
 **`craft.lightbox.getSettings()`**
  
-A shortcut for returning a copy of the loaded plugin config object. See [Creating your own gallery](https://github.com/dodecastudio/craft-lightbox/wiki/Templating#creating-your-own-gallery).
-
+A shortcut for returning a copy of the loaded plugin config object. See [Accessing settings from templates](#accessing-settings-from-templates).
 
 
 ## Basic usage
@@ -117,4 +116,14 @@ To fully customise the markup of a gallery, it is straightforward enough to gene
 
 ### Accessing settings from templates
 
-TBD
+Sometimes it's helpful to access settings from within a twig template. Some helper variables enabled this, so that you can fetch a single variable by passing a setting handle to the `getSettingValue` method:
+
+```twig
+{{craft.lightbox.getSettingValue('launchLightboxCssClass') }}
+```
+
+Or, to check the loaded config, you can fetch the entire settings object with the shorthand `getSettings` method:
+
+```twig
+{{craft.lightbox.getSettings() }}
+```
