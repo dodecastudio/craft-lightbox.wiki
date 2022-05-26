@@ -1,6 +1,6 @@
-Most aspects of the lightbox can be configured through the plugin's [`config.php`](src/config.php) settings, or through [templating customisation](https://github.com/dodecastudio/craft-lightbox/wiki/Templating).
+Most aspects of the lightbox can be configured through the plugin's [`config.php`](https://github.com/dodecastudio/craft-lightbox/blob/craft-v4/config.php) settings, or through [templating customisation](https://github.com/dodecastudio/craft-lightbox/wiki/Templating).
 
-For a complete list of all available settings, please see the [`config.php`](src/config.php) example.
+For a complete list of all available settings, please see the [`config.php`](https://github.com/dodecastudio/craft-lightbox/blob/craft-v4/config.php) example.
 
 ## Core settings
 
