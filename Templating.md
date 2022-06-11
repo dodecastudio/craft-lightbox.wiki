@@ -44,7 +44,7 @@ To do this, you will need an `Asset` resource and the plugin's `linkAttrs` metho
 ```twig
 {# Display a link that launches the Lightbox #}
 {% set myAsset = craft.assets().one() %}
-<a {{ craft.lightbox.linkAttrs(myAsset) }}>Launch {{myAsset.filename}} in Lightbox</a>
+<a {{ attr(craft.lightbox.linkAttrs(myAsset)) }}>Launch {{myAsset.filename}} in Lightbox</a>
 ```
 ### Embedding a gallery
 
@@ -71,7 +71,7 @@ To keep multiple images on the same page in separate galleries, simply assign th
 ```twig
 {# Launch a single image in the first gallery #}
 {% set myAsset = craft.assets().one() %}
-<a {{ craft.lightbox.linkAttrs(myAsset, "Gallery one") }}>Launch {{myAsset.filename}} in Lightbox</a>
+<a {{ attr(craft.lightbox.linkAttrs(myAsset, "Gallery one")) }}>Launch {{myAsset.filename}} in Lightbox</a>
 {# Embed a second gallery that launches in a separate Lightbox  #}
 {% set myAssetQuery = craft.assets().limit(20) %}
 {{ craft.lightbox.gallery(myAssetQuery, "Gallery two") }}
@@ -109,7 +109,7 @@ To fully customise the markup of a gallery, it is straightforward enough to gene
 {# Embed a gallery of images #}
 {% set myAssetQuery = craft.assets().limit(20) %}
 {% for myAsset in myAssetQuery %}
-   <button {{ craft.lightbox.linkAttrs(myAsset, "Craft Assets Gallery") }}><img src="{{myAsset.url}}" alt="{{myAsset.alt}}"/></button>
+   <button {{ attr(craft.lightbox.linkAttrs(myAsset, "Craft Assets Gallery")) }}><img src="{{myAsset.url}}" alt="{{myAsset.alt}}"/></button>
 {% endfor %}
 ```
 
