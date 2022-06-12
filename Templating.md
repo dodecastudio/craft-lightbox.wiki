@@ -71,7 +71,7 @@ To keep multiple images on the same page in separate galleries, simply assign th
 ```twig
 {# Launch a single image in the first gallery #}
 {% set myAsset = craft.assets().one() %}
-<a {{ attr(craft.lightbox.linkAttrs(myAsset, "Gallery one")) }}>Launch {{myAsset.filename}} in Lightbox</a>
+<a href="{{myAsset.url}}" {{ attr(craft.lightbox.linkAttrs(myAsset, "Gallery one")) }}>Launch {{myAsset.filename}} in Lightbox</a>
 {# Embed a second gallery that launches in a separate Lightbox  #}
 {% set myAssetQuery = craft.assets().limit(20) %}
 {{ craft.lightbox.gallery(myAssetQuery, "Gallery two") }}
@@ -79,6 +79,31 @@ To keep multiple images on the same page in separate galleries, simply assign th
 
 
 ## Advanced usage
+
+
+### Creating your own gallery
+
+To fully customise the markup of a gallery, it is straightforward enough to generate your own markup in the way that you'd expect.
+
+```twig
+{# Embed a gallery of images #}
+{% set myAssetQuery = craft.assets().limit(20) %}
+{% for myAsset in myAssetQuery %}
+   <button {{ attr(craft.lightbox.linkAttrs(myAsset, "Craft Assets Gallery")) }}><img src="{{myAsset.url}}" alt="{{myAsset.alt}}"/></button>
+{% endfor %}
+```
+
+### Editing gallery and link attributes
+
+Sometimes you might want to tweak gallery or link attributes directly. You can do this as you'd expect, using Twig's `merge` filter.
+			
+```twig	
+{% set defaultGalleryAttrs = craft.lightbox.galleryAttrs("Craft Assets Gallery") %}
+{% set newGalleryAttrs = defaultGalleryAttrs|merge({ 
+  "class": ["grid", "grid-cols-2", "md:grid-cols-2", "lg:grid-cols-3", "xl:grid-cols-4", "gap-5", "mb-2"]
+}) %}
+<div {{ attr(newGalleryAttrs) }}>
+```
 
 ### Customising the lightbox controls
 
@@ -99,20 +124,6 @@ There are three `button` elements that are used to control the lightbox: Close, 
 {# Embed the Lightbox on the page #}
 {{ craft.lightbox.lightbox(closeButton, previousButton, nextButton) }}
 ```
-
-
-### Creating your own gallery
-
-To fully customise the markup of a gallery, it is straightforward enough to generate your own markup in the way that you'd expect.
-
-```twig
-{# Embed a gallery of images #}
-{% set myAssetQuery = craft.assets().limit(20) %}
-{% for myAsset in myAssetQuery %}
-   <button {{ attr(craft.lightbox.linkAttrs(myAsset, "Craft Assets Gallery")) }}><img src="{{myAsset.url}}" alt="{{myAsset.alt}}"/></button>
-{% endfor %}
-```
-
 
 ### Accessing settings from templates
 
