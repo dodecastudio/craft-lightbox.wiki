@@ -92,3 +92,5 @@ return [
 | `cssClassesGalleryImage` | `string` | | List of CSS classes for the images in a gallery. |
 | `cssClassScreenReaderOnly` | `string` | `clb-sr-only` | CSS class for the images in a gallery. |
 | `cssClassesScreenReaderOnly` | `string` | | List of CSS classes for the images in a gallery. |
+| `cssClassDisableScroll` | `string` | `clb-disablescroll` | CSS class for the `body` tag when document scroll is disabled. |
+| `cssClassesDisableScroll` | `string` | | List of CSS classes for the `body` tag when document scroll is disabled. |
