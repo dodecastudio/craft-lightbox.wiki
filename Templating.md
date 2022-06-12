@@ -100,7 +100,7 @@ Sometimes you might want to tweak gallery or link attributes directly. You can d
 ```twig	
 {% set defaultGalleryAttrs = craft.lightbox.galleryAttrs("Craft Assets Gallery") %}
 {% set newGalleryAttrs = defaultGalleryAttrs|merge({ 
-  "class": ["grid", "grid-cols-2", "md:grid-cols-2", "lg:grid-cols-3", "xl:grid-cols-4", "gap-5", "mb-2"]
+  "class": ["grid", "grid-cols-2", "lg:grid-cols-4", "gap-5"]
 }) %}
 <div {{ attr(newGalleryAttrs) }}>
 ```
