@@ -59,7 +59,7 @@ The plugin can easily generate markup for an image gallery. This is essentially 
 To improve accessibility, give the gallery a title like so:
 
 ```twig
-{{ craft.lightbox.gallery(myAssetQuery, "Craft Assets Gallery") }}`
+{{ craft.lightbox.gallery(myAssetQuery, "Craft Assets Gallery") }}
 ```
 
 The gallery title will be read out by assistive technologies.
