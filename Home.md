@@ -4,7 +4,7 @@ Craft Lightbox renders a simple and lightweight image Lightbox that is both resp
 
 ## Requirements
 
-### Lightbox version 2.X (_default_)
+### Lightbox version 2.X (_default branch_)
 - Craft CMS 4.x
 - PHP 8.0.2+
 
