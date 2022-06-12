@@ -44,7 +44,7 @@ To do this, you will need an `Asset` resource and the plugin's `linkAttrs` metho
 ```twig
 {# Display a link that launches the Lightbox #}
 {% set myAsset = craft.assets().one() %}
-<a {{ attr(craft.lightbox.linkAttrs(myAsset)) }}>Launch {{myAsset.filename}} in Lightbox</a>
+<a href="{{myAsset.url}}" {{ attr(craft.lightbox.linkAttrs(myAsset)) }}>Launch {{myAsset.filename}} in Lightbox</a>
 ```
 ### Embedding a gallery
 
