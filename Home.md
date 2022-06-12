@@ -4,8 +4,13 @@ Craft Lightbox renders a simple and lightweight image Lightbox that is both resp
 
 ## Requirements
 
+### Lightbox version 2.X (_default_)
 - Craft CMS 4.x
 - PHP 8.0.2+
+
+### Lightbox version 1.X
+- Craft CMS 3.x
+- PHP 7.4+
 
 ## Installation
 
@@ -18,6 +23,10 @@ Install the plugin as follows:
 2. Then tell Composer to load the plugin:
 
        composer require dodecastudio/craft-lightbox
+
+   or, with a version:
+
+       composer require dodecastudio/craft-lightbox "^1.0"
 
 3. In the Control Panel, go to **Settings** → **Plugins** and click the **Install** button for Craft Lightbox.
 
