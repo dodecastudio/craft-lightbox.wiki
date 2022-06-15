@@ -134,11 +134,11 @@ Note: You can control the appearance of all the buttons using the available [CSS
 Sometimes it's helpful to access settings from within a twig template. Some helper variables enabled this, so that you can fetch a single variable by passing a setting handle to the `getSettingValue` method:
 
 ```twig
-{{craft.lightbox.getSettingValue('launchLightboxCssClass') }}
+{{ craft.lightbox.getSettingValue('launchLightboxCssClass') }}
 ```
 
 Or, to check the loaded config, you can fetch the entire settings object with the shorthand `getSettings` method:
 
 ```twig
-{{craft.lightbox.getSettings() }}
+{{ craft.lightbox.getSettings() }}
 ```
