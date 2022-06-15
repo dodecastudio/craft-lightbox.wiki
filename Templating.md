@@ -55,6 +55,7 @@ The plugin can easily generate markup for an image gallery. This is essentially 
 {% set myAssetQuery = craft.assets().limit(20) %}
 {{ craft.lightbox.gallery(myAssetQuery) }}
 ```
+_Note: Because the `gallery` method requires an `AssetQuery`, do not execute the query with `.all()`._
 
 To improve accessibility, give the gallery a title like so:
 
@@ -87,7 +88,7 @@ To fully customise the markup of a gallery, it is straightforward enough to gene
 
 ```twig
 {# Embed a gallery of images #}
-{% set myAssetQuery = craft.assets().limit(20) %}
+{% set myAssetQuery = craft.assets().limit(20).all() %}
 {% for myAsset in myAssetQuery %}
    <button {{ attr(craft.lightbox.linkAttrs(myAsset, "Craft Assets Gallery")) }}><img src="{{myAsset.url}}" alt="{{myAsset.alt}}"/></button>
 {% endfor %}
@@ -125,7 +126,7 @@ There are three `button` elements that are used to control the lightbox: Close, 
 {{ craft.lightbox.lightbox(closeButton, previousButton, nextButton) }}
 ```
 
-Note: You can control the appearance of all the buttons using the available [CSS Class config](https://github.com/dodecastudio/craft-lightbox/wiki/Configuration) options: `cssClassLightboxControlClose`, `cssClassesLightboxControlClose`, `cssClassLightboxControlPrevious`, `cssClassesLightboxControlPrevious`, `cssClassLightboxControlNext`, `cssClassesLightboxControlNext`.
+_Note: You can control the appearance of all the buttons using the available [CSS Class config](https://github.com/dodecastudio/craft-lightbox/wiki/Configuration) options: `cssClassLightboxControlClose`, `cssClassesLightboxControlClose`, `cssClassLightboxControlPrevious`, `cssClassesLightboxControlPrevious`, `cssClassLightboxControlNext`, `cssClassesLightboxControlNext`._
 
 
 
