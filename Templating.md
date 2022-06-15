@@ -125,6 +125,10 @@ There are three `button` elements that are used to control the lightbox: Close, 
 {{ craft.lightbox.lightbox(closeButton, previousButton, nextButton) }}
 ```
 
+Note: You can control the appearance of all the buttons using the available [CSS Class config](https://github.com/dodecastudio/craft-lightbox/wiki/Configuration) options: `cssClassLightboxControlClose`, `cssClassesLightboxControlClose`, `cssClassLightboxControlPrevious`, `cssClassesLightboxControlPrevious`, `cssClassLightboxControlNext`, `cssClassesLightboxControlNext`.
+
+
+
 ### Accessing settings from templates
 
 Sometimes it's helpful to access settings from within a twig template. Some helper variables enabled this, so that you can fetch a single variable by passing a setting handle to the `getSettingValue` method:
