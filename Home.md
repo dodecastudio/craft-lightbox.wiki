@@ -35,8 +35,10 @@ Install the plugin as follows:
 To get started, create an `AssetQuery` and give it to lightbox's `gallery` method. Then include lightbox's `render` method:
 
 ```twig
-{# Embed a gallery of images that will all launch the Lightbox #}
+{# Fetch some images #}
 {% set myAssetQuery = craft.assets().limit(20) %}
+
+{# Display the images in a gallery #}
 {{ craft.lightbox.gallery(myAssetQuery) }}
 
 {# Embed the Lightbox on the page #}
