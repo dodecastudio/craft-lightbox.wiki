@@ -1,8 +1,8 @@
-Most aspects of the lightbox can be configured through the plugin's [`lightbox-config.php`](https://github.com/dodecastudio/craft-lightbox/blob/craft-v4/lightbox-config.php) settings, or through [templating customisation](https://github.com/dodecastudio/craft-lightbox/wiki/Templating).
+Most aspects of the lightbox can be configured through the plugin's [`lightbox-config.php`](https://github.com/dodecastudio/craft-lightbox/blob/main/lightbox-config.php) settings, or through [templating customisation](https://github.com/dodecastudio/craft-lightbox/wiki/Templating).
 
 To customise the settings, copy the `lightbox-config.php` file over to your projects `config/` directory, and rename to `lightbox.php`.
 
-For a complete list of all available settings, please see the [`config.php`](https://github.com/dodecastudio/craft-lightbox/blob/craft-v4/config.php) example.
+For a complete list of all available settings, please see the [`lightbox-config.php`](https://github.com/dodecastudio/craft-lightbox/blob/main/lightbox-config.php) example.
 
 ## Core settings
 
@@ -22,7 +22,7 @@ For a complete list of all available settings, please see the [`config.php`](htt
 | `transformSizeMd`         | `int`    | 640                 | The maximum width or height for the medium image transform, applied to an image in the Lightbox.                                                                                                                                                                                                                                |
 | `transformSizeLg`         | `int`    | 1200                | The maximum width or height for the large image transform, applied to an image in the Lightbox.                                                                                                                                                                                                                                 |
 | `transformSizeXl`         | `int`    | 2400                | The maximum width or height for the extra large image transform, applied to an image in the Lightbox.                                                                                                                                                                                                                           |
-| `useAverageColorThemeing` | `bool`   | `true`              | If [Craft Blurhash](https://plugins.craftcms.com/blur-hash?cmsConstraint=%5E4.0) is installed, enabling this will use an image's [average color](https://github.com/dodecastudio/craft-blurhash/tree/craft-v4#returning-average-color-for-an-image) as the background-color of the Lightbox when that image is being displayed. |
+| `useAverageColorThemeing` | `bool`   | `true`              | If [Craft Blurhash](https://plugins.craftcms.com/blur-hash?cmsConstraint=%5E4.0) is installed, enabling this will use an image's [average color](https://github.com/dodecastudio/craft-blurhash/tree/main#returning-average-color-for-an-image) as the background-color of the Lightbox when that image is being displayed. |
 
 ## CSS Settings
 
