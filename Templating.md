@@ -38,14 +38,46 @@ Lightbox must be embedded in to your page templates, on every page you intend to
 
 ### Launching the lightbox
 
+#### Image assets
+
 With the lightbox embedded in your page, a trigger is needed to launch the lightbox. 
 To do this, you will need an `Asset` resource and the plugin's `linkAttrs` method to generate a link e.g:
 
 ```twig
-{# Display a link that launches the Lightbox #}
+{# Display a link that launches an image in the lightbox #}
 {% set myAsset = craft.assets().kind("image").one() %}
 <a href="{{myAsset.url}}" {{ attr(craft.lightbox.linkAttrs(myAsset)) }}>Launch {{myAsset.filename}} in Lightbox</a>
 ```
+
+#### Video assets
+
+Video assets can also be launched in the lightbox, embedded with the HTML5 `video` element.
+
+```twig
+{# Display a link that launches a video in the lightbox #}
+{% set myAsset = craft.assets().kind("video").one() %}
+<a href="{{myAsset.url}}" {{ attr(craft.lightbox.linkAttrs(myAsset)) }}>Launch {{myAsset.filename}} in Lightbox</a>
+```
+
+#### Video URLs
+
+In addition to video assets, it's also possible to launch the lightbox with a URL to YouTube, Vimeo or video file. With this option, it's also possible to set the title and caption by defining a `data-title` attribute on the element that launches the lightbox.
+
+```twig
+{# Display a link that launches a YouTube URL as an embedded video in the Lightbox #}
+<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" {{ attr(craft.lightbox.linkAttrs("https://www.youtube.com/watch?v=dQw4w9WgXcQ")) }} data-title="A timeless classic">Launch YouTube video in Lightbox</a>
+```
+
+#### HTML content
+
+HTML content can also be launched in the lightbox by supplying an ID (`#my-html`) or CSS selector (`.myclass`) as a string to the `linkAttrs` method. The first element found on the page that matches the query will be placed inside the lightbox. Once again, the caption can be set by defining `data-title` on the element that launches the lightbox.
+
+```twig
+{# Display a link that launches HTML inside the Lightbox #}
+<button {{ attr(craft.lightbox.linkAttrs("#my-html")) }} data-title="Custom HTML content">Launch HTML content in Lightbox</button>
+<div id="my-html"><p>Some HTML content.</p></div>
+```
+
 ### Embedding a gallery
 
 The plugin can easily generate markup for an image gallery. This is essentially a group of images that all launch the lightbox when clicked. To create a gallery, simply pass an `AssetQuery` to the gallery method:
