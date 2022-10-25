@@ -96,3 +96,10 @@ return [
 | `cssClassesScreenReaderOnly` | `string` | | List of CSS classes for the images in a gallery. |
 | `cssClassDisableScroll` | `string` | `clb-disablescroll` | CSS class for the `body` tag when document scroll is disabled. |
 | `cssClassesDisableScroll` | `string` | | List of CSS classes for the `body` tag when document scroll is disabled. |
+| `cssClassVideoContainer` | `string` | `clb-videocontainer` | CSS class for a video content container. |
+| `cssClassesVideoContainer` | `string` | | List of CSS classes for a video content container. |
+| `cssClassVideo` | `string` | `clb-video` | CSS class for a lightbox video content element. |
+| `cssClassesVideo` | `string` | | List of CSS classes for a lightbox video content element. |
+| `cssClassIframe` | `string` | `clb-iframe` | CSS class for an embedded content iframe (YouTube or Vimeo). |
+| `cssClassesIframe` | `string` | | List of CSS classes for an embedded content iframe (YouTube or Vimeo). |
+
