@@ -21,7 +21,7 @@ Install the plugin as follows:
 
    or, with a version:
 
-       composer require dodecastudio/craft-lightbox "^2.0"
+       composer require dodecastudio/craft-lightbox
 
 3. In the Control Panel, go to **Settings** → **Plugins** and click the **Install** button for Craft Lightbox.
 
