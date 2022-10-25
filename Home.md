@@ -4,13 +4,9 @@ Craft Lightbox renders a simple and lightweight image Lightbox that is both resp
 
 ## Requirements
 
-### Lightbox version 2.X (_default branch_)
-- Craft CMS 4.x
-- PHP 8.0.2+
-
-### Lightbox version 1.X
-- Craft CMS 3.x
-- PHP 7.4+
+### Lightbox version 2.X
+- Craft CMS 3.x or 4.x
+- PHP 7.4 and higher
 
 ## Installation
 
@@ -26,7 +22,7 @@ Install the plugin as follows:
 
    or, with a version:
 
-       composer require dodecastudio/craft-lightbox "^1.0"
+       composer require dodecastudio/craft-lightbox "^2.0"
 
 3. In the Control Panel, go to **Settings** → **Plugins** and click the **Install** button for Craft Lightbox.
 
@@ -38,7 +34,7 @@ Otherwise, create an `AssetQuery` and give it to lightbox's `gallery` method. Th
 
 ```twig
 {# Fetch some images #}
-{% set myAssetQuery = craft.assets().limit(20) %}
+{% set myAssetQuery = craft.assets().kind("image").limit(20) %}
 
 {# Display the images in a gallery #}
 {{ craft.lightbox.gallery(myAssetQuery) }}
