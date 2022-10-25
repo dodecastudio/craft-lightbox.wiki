@@ -173,5 +173,5 @@ Sometimes it's helpful to access settings from within a twig template. Some help
 Or, to check the loaded config, you can fetch the entire settings object with the shorthand `getSettings` method:
 
 ```twig
-{{ craft.lightbox.getSettings() }}
+{{ dump(craft.lightbox.getSettings()) }}
 ```
