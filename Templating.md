@@ -160,6 +160,9 @@ There are three `button` elements that are used to control the lightbox: Close, 
 
 _Note: You can control the appearance of all the buttons using the available [CSS Class config](https://github.com/dodecastudio/craft-lightbox/wiki/Configuration) options: `cssClassLightboxControlClose`, `cssClassesLightboxControlClose`, `cssClassLightboxControlPrevious`, `cssClassesLightboxControlPrevious`, `cssClassLightboxControlNext`, `cssClassesLightboxControlNext`._
 
+### Using rich captions
+
+A data attribute called `captioncontent` exists for using HTML based captions in the lightbox, helpful for basic markup and formatting. To use this, you will need a customise the link attributes, or simply add a `data-captioncontent` attribute to your link. The value must be a valid selector, the HTML contents of which will be placed inside the lightbox caption. There's a reference example in the [Demo template](https://github.com/dodecastudio/craft-lightbox/blob/main/resources/demo.twig).
 
 
 ### Accessing settings from templates
