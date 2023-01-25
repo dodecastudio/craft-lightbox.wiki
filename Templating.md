@@ -155,7 +155,7 @@ There are three `button` elements that are used to control the lightbox: Close, 
 {% endset %}
 			
 {# Embed the Lightbox on the page #}
-{{ craft.lightbox.lightbox(closeButton, previousButton, nextButton) }}
+{{ craft.lightbox.render(closeButton, previousButton, nextButton) }}
 ```
 
 _Note: You can control the appearance of all the buttons using the available [CSS Class config](https://github.com/dodecastudio/craft-lightbox/wiki/Configuration) options: `cssClassLightboxControlClose`, `cssClassesLightboxControlClose`, `cssClassLightboxControlPrevious`, `cssClassesLightboxControlPrevious`, `cssClassLightboxControlNext`, `cssClassesLightboxControlNext`._
